@@ -13,4 +13,14 @@ updatedAt | datetime | not null
 * unique on `email`
 * Sequelize `hasMany` `Bookshelves` association
 
+## `BookShelves`
+column name | data type | details
+----------- | --------- | -------
+id | integer | not null, primary key
+shelfName | string(50) | not null
+userId | integer | not null
+createdAt | datetime | not null
+updatedAt | datetime | not null
+* Sequelize `hasOne` `Users` association
+
 ![Database Schema Diagram](https://i.imgur.com/XYlrNd4.png)
