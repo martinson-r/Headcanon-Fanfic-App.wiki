@@ -21,7 +21,7 @@ shelfName | string(50) | not null
 userId | integer | not null
 createdAt | datetime | not null
 updatedAt | datetime | not null
-* Sequelize `hasOne` `Users` association
+* Sequelize `belongsTo` `Users` association
 * Sequelize `hasMany` `Books` association
 
 ![Database Schema Diagram](https://i.imgur.com/XYlrNd4.png)
