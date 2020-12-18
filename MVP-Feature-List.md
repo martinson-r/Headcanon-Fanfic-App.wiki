@@ -5,12 +5,12 @@
 * Logged-in users can change their password.
 
 ## 1. Fics
+* Logged-in users can add Fics to the general, site-wide database.
 * All users can view the Title, Author(s), Synopsis, Reviews, overall Rating of a Fic.
 * All users can see a link to wherever the Fic exists on the internet.
 * All users can see any other Fics in the same series as the current Fic.
 
 ## 1. Bookshelves
-* Logged-in users can add Fics to the general, site-wide database.
 * Logged-in users can add Fics to their personal list of collected Fics.
 * Logged-in users can sort Fics into categories (Bookshelves).
 * Logged-in users can view the details of each Fic in their list.
