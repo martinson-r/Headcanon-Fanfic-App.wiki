@@ -4,4 +4,4 @@ Link: [mvp-feature-list](https://github.com/martinson-r/Fanfic_App/wiki/MVP-Feat
 
 ## Database Schema
 Schema of the PostgresQL database
-Link: coming soon
+Link: [database-schema](https://github.com/martinson-r/Fanfic_App/wiki/Database-Schema)
