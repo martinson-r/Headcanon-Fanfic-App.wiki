@@ -1,6 +1,6 @@
 ## MVP Feature List
 List of features needed for the minimum viable product, MVP
-Link: mvp-feature-list
+Link: [mvp-feature-list](https://github.com/martinson-r/Fanfic_App/wiki/MVP-Feature-List)
 
 ## Database Schema
 Schema of the PostgresQL database
