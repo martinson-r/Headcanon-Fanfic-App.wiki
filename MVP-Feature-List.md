@@ -23,7 +23,7 @@
 * Logged-in users can mark a Fic as read, once they have read it.
 
 ## 1. Bonus: Search across multiple models
-* Users can search for a Fic by name, genre, or intellectual property.
+* Users can search for a Fic by name, author(s), genre, or intellectual property.
 
 ## 1. Bonus: Tags
 * Logged-in users can add Tags to fics. 
