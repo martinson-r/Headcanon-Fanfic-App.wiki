@@ -1,0 +1,1 @@
+![Database Schema Diagram](https://i.imgur.com/XYlrNd4.png)
