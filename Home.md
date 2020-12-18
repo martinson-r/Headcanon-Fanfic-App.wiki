@@ -1,5 +1,5 @@
 ## MVP Feature List
-List of features needed for the minimum viable product, MVP
+List of features needed for the minimum viable product, MVP<br />
 Link: [mvp-feature-list](https://github.com/martinson-r/Fanfic_App/wiki/MVP-Feature-List)
 
 ## Database Schema
