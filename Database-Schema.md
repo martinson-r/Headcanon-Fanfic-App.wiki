@@ -11,7 +11,7 @@ createdAt | datetime | not null
 updatedAt | datetime | not null
 * unique on `username`
 * unique on `email`
-* Sequelize `belongsToMany` `Bookshelves` association
+* Sequelize `hasMany` `Bookshelves` association
 
 ## `BookShelves`
 column name | data type | details
