@@ -3,5 +3,5 @@ List of features needed for the minimum viable product, MVP<br />
 Link: [mvp-feature-list](https://github.com/martinson-r/Fanfic_App/wiki/MVP-Feature-List)
 
 ## Database Schema
-Schema of the PostgresQL database
+Schema of the PostgresQL database<br />
 Link: [database-schema](https://github.com/martinson-r/Fanfic_App/wiki/Database-Schema)
