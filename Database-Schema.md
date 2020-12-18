@@ -22,6 +22,6 @@ userId | integer | not null, foreign key
 createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsTo` `Users` association
-* Sequelize `belongsToMany` `Books` association
+* Sequelize `belongsToMany` `Fics` association
 
 ![Database Schema Diagram](https://i.imgur.com/XYlrNd4.png)
