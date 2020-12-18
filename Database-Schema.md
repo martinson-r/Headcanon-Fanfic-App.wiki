@@ -18,7 +18,7 @@ column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
 shelfName | string(50) | not null
-userId | integer | not null
+userId | integer | not null, foreign key
 createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsTo` `Users` association
