@@ -11,7 +11,7 @@ createdAt | datetime | not null
 updatedAt | datetime | not null
 * unique on `username`
 * unique on `email`
-* Sequelize `hasMany` `Bookshelves` association
+* Sequelize `belongsToMany` `Bookshelves` association
 
 ## `BookShelves`
 column name | data type | details
@@ -22,6 +22,6 @@ userId | integer | not null, foreign key
 createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsTo` `Users` association
-* Sequelize `hasMany` `Books` association
+* Sequelize `belongsToMany` `Books` association
 
 ![Database Schema Diagram](https://i.imgur.com/XYlrNd4.png)
