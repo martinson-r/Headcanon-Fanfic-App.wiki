@@ -24,4 +24,4 @@ updatedAt | datetime | not null
 * Sequelize `belongsTo` `Users` association
 * Sequelize `belongsToMany` `Fics` association
 
-![Database Schema Diagram](https://i.imgur.com/XYlrNd4.png)
+![Database Schema Diagram](https://i.imgur.com/rheN2i0.png)
