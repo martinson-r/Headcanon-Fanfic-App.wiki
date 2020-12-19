@@ -45,6 +45,27 @@ authorListsId | integer | not null, foreign key
 createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsTo` `AuthorLists` association
-* Sequelize `belongsToMany` `BookShelves` association
+* Sequelize `belongsToMany` `FicLists` association
+* Sequelize `belongsToMany` `GenreLists` association
+
+## `FicLists`
+column name | data type | details
+----------- | --------- | -------
+id | integer | not null, primary key
+bookShelfId | integer | not null, foreign key
+ficId | integer | not null, foreign key
+createdAt | datetime | not null
+updatedAt | datetime | not null
+* Sequelize `belongsToMany` `GenreLists` association
+
+## `GenreLists`
+column name | data type | details
+----------- | --------- | -------
+id | integer | not null, primary key
+bookShelfId | integer | not null, foreign key
+ficId | integer | not null, foreign key
+createdAt | datetime | not null
+updatedAt | datetime | not null
+* Sequelize `belongsToMany` `FicLists` association
 
 ![Database Schema Diagram](https://i.imgur.com/ChcLnN4.png)
