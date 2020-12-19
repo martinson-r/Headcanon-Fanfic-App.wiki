@@ -66,7 +66,7 @@ updatedAt | datetime | not null
 * Sequelize `belongsToMany` `FicLists` association
 * Sequelize `belongsToMany` `Genres` association
 
-## `Genres`
+## `Series`
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
@@ -75,7 +75,7 @@ createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsToMany` `GenreLists` association
 
-## `AuthorLists`
+## `SeriesLists`
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
