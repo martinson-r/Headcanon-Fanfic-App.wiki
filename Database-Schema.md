@@ -50,8 +50,10 @@ updatedAt | datetime | not null
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
-bookShelfId | integer | not null, foreign key
+ficShelfId | integer | not null, foreign key
 ficId | integer | not null, foreign key
+privateStatus | boolean | not null
+readStatus | boolean | not null
 createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsToMany` `GenreLists` association
