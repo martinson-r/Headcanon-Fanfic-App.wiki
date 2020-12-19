@@ -62,10 +62,19 @@ updatedAt | datetime | not null
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
-bookShelfId | integer | not null, foreign key
 ficId | integer | not null, foreign key
 createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsToMany` `FicLists` association
+* Sequelize `belongsToMany` `Genres` association
+
+## `Genres`
+column name | data type | details
+----------- | --------- | -------
+id | integer | not null, primary key
+genreName | string(50) | not null
+createdAt | datetime | not null
+updatedAt | datetime | not null
+* Sequelize `belongsToMany` `GenreLists` association
 
 ![Database Schema Diagram](https://i.imgur.com/ChcLnN4.png)
