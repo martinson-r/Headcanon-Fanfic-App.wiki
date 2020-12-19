@@ -4,8 +4,8 @@ Schema for PostgresQL using Sequelize ORM
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
-userName | string(255) | not null, unique
-email | string(255) | not null, unique
+userName | varchar(50) | not null, unique
+email | varchar(50) | not null, unique
 hashedPassword | string | not null
 createdAt | datetime | not null
 updatedAt | datetime | not null
