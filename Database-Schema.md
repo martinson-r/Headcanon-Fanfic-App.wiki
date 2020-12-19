@@ -19,6 +19,14 @@ column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
 userId | integer | not null, foreign key
+userFriendsId | integer | not null, foreign key
+* Sequelize `belongsTo` `Users` association
+
+## `UserFriends`
+column name | data type | details
+----------- | --------- | -------
+id | integer | not null, primary key
+userId | integer | not null, foreign key
 * Sequelize `belongsTo` `Users` association
 
 
@@ -28,6 +36,7 @@ column name | data type | details
 id | integer | not null, primary key
 shelfName | string(50) | not null
 userId | integer | not null, foreign key
+ficListId | integer | not null, foreign key
 createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsTo` `Users` association
@@ -52,7 +61,6 @@ updatedAt | datetime | not null
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
-ficShelfId | integer | not null, foreign key
 ficId | integer | not null, foreign key
 privateStatus | boolean | not null
 readStatus | boolean | not null
