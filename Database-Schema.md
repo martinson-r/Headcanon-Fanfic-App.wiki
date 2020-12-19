@@ -12,7 +12,7 @@ updatedAt | datetime | not null
 * unique on `username`
 * unique on `email`
 * Sequelize `hasMany` `Bookshelves` association
-* Sequelize `hasMany` `FriendsLists` association
+* Sequelize `belongsTo` `FriendsLists` association
 
 ## `FriendsLists`
 column name | data type | details
@@ -20,14 +20,15 @@ column name | data type | details
 id | integer | not null, primary key
 userId | integer | not null, foreign key
 userFriendsId | integer | not null, foreign key
-* Sequelize `belongsTo` `Users` association
+* Sequelize `hasMany` `Users` association
+* Sequelize `hasMany` `UserFriends` association
 
 ## `UserFriends`
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
 userId | integer | not null, foreign key
-* Sequelize `belongsTo` `Users` association
+* Sequelize `belongsTo` `FriendsLists` association
 
 
 ## `FicShelves`
