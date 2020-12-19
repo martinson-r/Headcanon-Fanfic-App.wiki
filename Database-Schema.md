@@ -134,4 +134,4 @@ createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsToMany` `Websites` association
 
-![Database Schema Diagram](https://i.imgur.com/qieO5Bf.png)
+![Database Schema Diagram](https://i.imgur.com/1GovzaB.png)
