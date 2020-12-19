@@ -31,6 +31,8 @@ userId | integer | not null, foreign key
 createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsTo` `Users` association
+* Sequelize `hasOne` `FicLists` association
+
 
 ## `Fics`
 column name | data type | details
@@ -56,9 +58,10 @@ privateStatus | boolean | not null
 readStatus | boolean | not null
 createdAt | datetime | not null
 updatedAt | datetime | not null
-* Sequelize `belongsToMany` `GenreLists` association
+* Sequelize `belongsToMany` `SeriesLists` association
+* Sequelize `hasOne` `FicShelves` association
 
-## `GenreLists`
+## `SeriesLists`
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
@@ -72,7 +75,7 @@ updatedAt | datetime | not null
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
-genreName | string(50) | not null
+seriesName | string(50) | not null
 createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsToMany` `GenreLists` association
