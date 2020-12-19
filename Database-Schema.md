@@ -18,7 +18,7 @@ updatedAt | datetime | not null
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
-userId | string(255) | not null, unique
+userId | integer | not null, unique
 * Sequelize `belongsTo` `Users` association
 
 
