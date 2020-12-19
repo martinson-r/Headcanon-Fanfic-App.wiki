@@ -47,4 +47,4 @@ updatedAt | datetime | not null
 * Sequelize `belongsTo` `AuthorLists` association
 * Sequelize `belongsToMany` `BookShelves` association
 
-![Database Schema Diagram](https://i.imgur.com/3FC90TD.png)
+![Database Schema Diagram](https://i.imgur.com/ChcLnN4.png)
