@@ -22,6 +22,29 @@ userId | integer | not null, foreign key
 createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsTo` `Users` association
+
+## `BookShelfLists`
+column name | data type | details
+----------- | --------- | -------
+id | integer | not null, primary key
+shelfName | string(50) | not null
+bookShelfId | integer | not null, foreign key
+ficId | integer | not null, foreign key
+createdAt | datetime | not null
+updatedAt | datetime | not null
+* Sequelize `belongsTo` `BookShelves` association
 * Sequelize `belongsToMany` `Fics` association
 
-![Database Schema Diagram](https://i.imgur.com/rheN2i0.png)
+## `Fics`
+column name | data type | details
+----------- | --------- | -------
+id | integer | not null, primary key
+title | string(50) | not null
+synopsis | string(50) | not null
+authorListsId | integer | not null, foreign key
+createdAt | datetime | not null
+updatedAt | datetime | not null
+* Sequelize `belongsTo` `AuthorLists` association
+* Sequelize `belongsToMany` `BookShelves` association
+
+![Database Schema Diagram](https://i.imgur.com/3FC90TD.png)
