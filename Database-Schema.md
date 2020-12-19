@@ -12,6 +12,15 @@ updatedAt | datetime | not null
 * unique on `username`
 * unique on `email`
 * Sequelize `hasMany` `Bookshelves` association
+* Sequelize `hasMany` `FriendsLists` association
+
+## `FriendsLists`
+column name | data type | details
+----------- | --------- | -------
+id | integer | not null, primary key
+userId | string(255) | not null, unique
+* Sequelize `belongsTo` `Users` association
+
 
 ## `BookShelves`
 column name | data type | details
